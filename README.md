@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # API de Livros
 
 API REST para consultar e gerenciar livros e autores, desenvolvida com Django e Django REST Framework com Django-Filter para filtros de pesquisa. Os dados são armazenados em um banco SQLite.
@@ -133,3 +134,7 @@ Substitua os dados do exemplo pelos campos e valores válidos para o recurso. Ma
 ### Autenticação por sessão
 
 A autenticação por sessão usa a sessão autenticada do Django no navegador. Por exemplo, um usuário autenticado no painel `/admin/` pode usar a mesma sessão na interface navegável da API. Nas requisições que alteram dados, o Django também exige a proteção CSRF; prefira o formulário da interface navegável ou envie o cookie e o token CSRF correspondentes.
+=======
+# Projeto-3-Django-API
+Projeto feito para o curso de Python + Django.
+>>>>>>> 85c3c696dabe0551d0c30cce92ed6ba28cf20300
